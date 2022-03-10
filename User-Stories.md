@@ -19,9 +19,7 @@ Acceptance Criteria:
 As a `logged-in user` I can `see a selection of questions` so that `I can read asked questions and navigate to them`
 
 Acceptance Criteria
-* Logged-in user can see asked questions in a list. — all of them? number of questions? modifiable?
-* Logged-in user can see number of answers in a list?
-* Logged-in user can navigate to the next page of questions?
+* Logged-in user can see all asked questions in a single list.
 
 ### Update
 As a `logged-in user that has posted a question,` I can `update my question` so that `my question can reflect new learning, clarification, or other editing`
