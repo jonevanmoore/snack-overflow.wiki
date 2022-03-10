@@ -41,6 +41,7 @@ As a `logged-in user that has posted a question`, I can `delete my question` so 
 As an `administrator`, I can `delete user questions` so that `the terms of use are upheld`
 
 Acceptance Criteria:
+
 * 
 
 
