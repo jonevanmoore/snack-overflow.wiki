@@ -2,7 +2,7 @@
 
 ## F1: Questions
 ### Create
-* As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
+As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
 
 Acceptance Criteria:
 * There should be a nav link to a new questions page for logged-in users
@@ -16,7 +16,7 @@ Acceptance Criteria:
 
 
 ### Read
-* As a `logged-in user` I can `see a selection of questions` so that `I can read asked questions and navigate to them`
+As a `logged-in user` I can `see a selection of questions` so that `I can read asked questions and navigate to them`
 
 Acceptance Criteria
 * Logged-in user can see asked questions in a list. — all of them? number of questions? modifiable?
@@ -24,7 +24,7 @@ Acceptance Criteria
 * Logged-in user can navigate to the next page of questions?
 
 ### Update
-* As a `logged-in user that has posted a question,` I can `update my question` so that `my question can reflect new learning, clarification, or other editing`
+As a `logged-in user that has posted a question,` I can `update my question` so that `my question can reflect new learning, clarification, or other editing`
 
 Acceptance Criteria
 * For the logged-in user to whom the question belongs, there should be an edit link on the questions page.
