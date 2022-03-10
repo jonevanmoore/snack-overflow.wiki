@@ -12,6 +12,8 @@ A logged in user may cancel their upvote or downvote without causing a redirect 
 * `DELETE /upvotes/:id`
 * `DELETE /downvotes/:id`
 
+## Editing Answers
+
 A logged in user may edit their answer without causing a redirect or refresh
 
 * `PUT /answers/:id`
