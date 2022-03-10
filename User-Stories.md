@@ -37,6 +37,7 @@ Acceptance Criteria
 ### Delete
 As a `logged-in user that has posted a question`, I can `delete my question` so that `my embarrassment is hidden`
 * I am actually not sure that a user should be able to delete a question. Alternatively,
+
 As an `administrator`, I can `delete user questions` so that `the terms of use are upheld`
 
 Acceptance Criteria:
