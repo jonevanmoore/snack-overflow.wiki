@@ -36,71 +36,98 @@ Acceptance Criteria
 
 ### Delete
 As a `logged-in user that has posted a question`, I can `delete my question` so that `my embarrassment is hidden`
-* I am actually not sure that a user should be able to delete a question. Alternatively,
-
-As an `administrator`, I can `delete user questions` so that `the terms of use are upheld`
 
 Acceptance Criteria:
-
-* 
+* The question should display a delete button for the user that is its owner
+* The delete button should delete the question, all answers, all answer upvotes, and all answer downvotes
+* The user should be redirected to the questions feed
 
 
 ## F2: Answers
 ### Create
-* As a `logged-in user` I can `answer questions` so that `I can share my valuable snack knowledge`
-  * Questions should be displayed with a link/button to a form to post a new answer (/questions/:questionId/answers/new)
+As a `logged-in user` I can `answer questions` so that `I can share my valuable snack knowledge`
+
+Acceptance Criteria
+* For logged-in users, questions should be displayed with a link/button to a form to post a new answer (/questions/:questionId/answers/new)
+* There should be a required field for the body text, and three optional fields for image links
+* There should be create and cancel buttons
+* Clicking the cancel button should redirect back to the post’s page, discarding all changes
+* Clicking the submit button should validate all inputs, and if there are errors, redirect back to the create answer page with errors displayed and fields pre-filled with the submitted content
+* If there are no errors, save and redirect back to the post’s page
 ### Read
 As `anyone` I can `view answers on questions` so that `I can gain snack knowledge`
+
+Acceptance Criteria
+* Answers should be displayed on the question’s individual page beneath the question
 ### Update
+
 As a `logged-in user` I can `edit answers that I posted`
-Edit button should only be shown to owners of answers
-Form should be pre-filled with existing answer
+
+Acceptance Criteria
+* Edit button should only be shown to owners of answers
+* Form should be pre-filled with existing answer
+* Clicking the edit button should save changes and hide the form, but update the answer dynamically without changing the page
 ### Delete
 As a `logged-in user` I can `delete answers that I posted`
-Delete button should only be shown to owners of answers (maybe also to the user who posted the initial question?)
-Clicking the delete button should bring up a modal asking the user to confirm deleting
-If confirmed, question should be deleted dynamically and the browser stays on the same page
 
+Acceptance Criteria
+* Delete button should only be shown to owners of answers and to the user who posted the initial question
+* Clicking the delete button should bring up a modal asking the user to confirm deleting
+* If confirmed, the question should be deleted and the browser is redirected back to the post’s page.
 
 ## F3: Search
 ### Create
-* A `logged-in user` can use the `search` bar to `search for relevant questions and answers related to snacks`
-  *A `user` can input `text data` into the search input field to `find relevant data from the title or body of a posted question`
-  *A `user` can click a `search` button or icon to `search the web page`
-  *A 
+A `logged-in user` can `use the 'search' bar` to `search for relevant questions and answers related to snacks`
+
+Acceptance Criteria
+* A `user` can input `text` into the search input field to `find relevant data from the title or body of a posted question`
+* A `user` can press “enter” or the “magnifying glass” to submit their search query
 ### Read
-*A `logged-in user` can `read` through an updated list of questions and answers to `find their relevant snack query`
-  *A `user` can scroll through the updated list to `find information`
-  *A `user` can click on any question post and be brought to the question post page
+A `logged-in user` can `read` through an updated list of questions and answers to `find their relevant snack query`
+
+Acceptance Criteria
+* A `user` can scroll through the updated list to `find information`
+* A `user` can click on any question post and be brought to the question post page
 ### Update
-*A `logged-in user` can re-enter or slightly change their 
-  *A `user` 
+A `logged-in user` can `re-enter or slightly change their search input` to `find better search results`
+
+Acceptance Criteria
+* A `user` can alter their search input to tailor the search results to their needs
 ### Delete
-*
-  *
+A `logged-in user` can remove all text from the search input field to remove all search results
+
+Acceptance Criteria
+* A `user` can clear the search input field to refresh the page back to the home page
 
 ## F4: Upvote / Downvote
 ### Create
-* As a `user`, I can `upvote or downvote on answers given to questions` so `other users can see the feedback of the answers given`
-  * Each answer given to a question has 2 arrow buttons next to it
-  * One arrow is for upvoting, the other for downvoting
+As a `user`, I can `upvote or downvote on answers given to questions` so `other users can see the feedback of the answers given`
+
+Acceptance Criteria
+* Votes are made dynamically
+* Each answer given to a question has 2 arrow buttons next to it
+* One arrow is for upvoting, the other for downvoting.
 
 ### Read
-* As a `user`, I can `see how people voted on answers` so I `know which ones are more credible.`
-  * Every answer displays the amount of votes it has
+As a `user`, I can `see how people voted on answers` so I `know which ones are more credible.`
+
+Acceptance Criteria
+* Every answer displays the amount of votes it has
 
 ### Update
-* As a `user`, I can `change my mind` with how I `vote on answers`
-  * An upvote can turn into a downvote, and vice versa
+As a `user`, I can `change my mind` with how I `vote on answers`
+
+Acceptance Criteria
+* An upvote can turn into a downvote, and vice versa
 
 ### Delete
-* As a `user` I can `delete my vote` to `stop engaging with the content.`
-  * There’s a button that deletes your vote
+As a `user` I can `delete my vote` to `stop engaging with the content.`
 
+Acceptance Criteria
+* There’s a button that deletes your vote
 
 
 ## B1: Polymorphic
 
 
 ## B2: Comments
-
