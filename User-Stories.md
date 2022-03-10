@@ -80,6 +80,7 @@ A `logged-in user` can `use the 'search' bar` to `search for relevant questions 
 Acceptance Criteria
 * A `user` can input `text` into the search input field to `find relevant data from the title or body of a posted question`
 * A `user` can press “enter” or the “magnifying glass” to submit their search query
+  * A list of results is displayed
 
 A `logged-in user` can `read` through an updated list of questions and answers to `find their relevant snack query`
 
