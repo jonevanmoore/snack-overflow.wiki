@@ -74,28 +74,23 @@ Acceptance Criteria
 * If confirmed, the question should be deleted and the browser is redirected back to the post’s page.
 
 ## F3: Search
-### Create
+
 A `logged-in user` can `use the 'search' bar` to `search for relevant questions and answers related to snacks`
 
 Acceptance Criteria
 * A `user` can input `text` into the search input field to `find relevant data from the title or body of a posted question`
 * A `user` can press “enter” or the “magnifying glass” to submit their search query
-### Read
+
 A `logged-in user` can `read` through an updated list of questions and answers to `find their relevant snack query`
 
 Acceptance Criteria
 * A `user` can scroll through the updated list to `find information`
 * A `user` can click on any question post and be brought to the question post page
-### Update
+
 A `logged-in user` can `re-enter or slightly change their search input` to `find better search results`
 
 Acceptance Criteria
 * A `user` can alter their search input to tailor the search results to their needs
-### Delete
-A `logged-in user` can remove all text from the search input field to remove all search results
-
-Acceptance Criteria
-* A `user` can clear the search input field to refresh the page back to the home page
 
 ## F4: Upvote / Downvote
 ### Create
