@@ -2,7 +2,7 @@
 
 ## F1: Questions
 ### Create
-As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
+* As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
 
 Acceptance Criteria:
 * There should be a nav link to a new questions page for logged-in users
@@ -17,13 +17,15 @@ Acceptance Criteria:
 
 ### Read
 * As a `logged-in user` I can `see a selection of questions` so that `I can read asked questions and navigate to them`
+
 Acceptance Criteria
-* Logged-in user can see asked questions in a list. — number of questions? modifiable?
+* Logged-in user can see asked questions in a list. — all of them? number of questions? modifiable?
 * Logged-in user can see number of answers in a list?
 * Logged-in user can navigate to the next page of questions?
 
 ### Update
 * As a `logged-in user that has posted a question,` I can `update my question` so that `my question can reflect new learning, clarification, or other editing`
+
 Acceptance Criteria
 * For the logged-in user to whom the question belongs, there should be an edit link on the questions page.
   * Other users should not be able to see the edit button
@@ -33,9 +35,13 @@ Acceptance Criteria
   * Otherwise, should display errors above the form with pre-filled values in the form fields
 
 ### Delete
-* As a `logged-in user that has posted a question`, I can `delete my question` so that `my embarrassment is hidden`
-  * I am actually not sure that a user should be able to delete a question. Alternatively,
-* As an `admin`, I can `delete user questions` 
+As a `logged-in user that has posted a question`, I can `delete my question` so that `my embarrassment is hidden`
+* I am actually not sure that a user should be able to delete a question. Alternatively,
+As an `administrator`, I can `delete user questions` so that `the terms of use are upheld`
+
+Acceptance Criteria:
+* 
+
 
 ## F2: Answers
 ### Create
