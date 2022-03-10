@@ -82,20 +82,20 @@ If confirmed, question should be deleted dynamically and the browser stays on th
 ## F4: Upvote / Downvote
 ### Create
 *As a `user`, I can `upvote or downvote on answers given to questions` so `other users can see the feedback of the answers given`
-	**Each answer given to a question has 2 arrow buttons next to it
-	** One arrow is for upvoting, the other for downvoting
+ *Each answer given to a question has 2 arrow buttons next to it
+ * One arrow is for upvoting, the other for downvoting
 
 ### Read
-	*As a `user`, I can `see how people voted on answers` so I `know which ones are more credible.`
-		**Every answer displays the amount of votes it has
+*As a `user`, I can `see how people voted on answers` so I `know which ones are more credible.`
+ *Every answer displays the amount of votes it has
 
 ### Update
-	*As a `user`, I can `change my mind` with how I `vote on answers`
-		**An upvote can turn into a downvote, and vice versa
+*As a `user`, I can `change my mind` with how I `vote on answers`
+ *An upvote can turn into a downvote, and vice versa
 
 ### Delete
-	*As a `user` I can `delete my vote` to `stop engaging with the content.`
-		**There’s a button that deletes your vote
+*As a `user` I can `delete my vote` to `stop engaging with the content.`
+ *There’s a button that deletes your vote
 
 
 
