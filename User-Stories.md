@@ -3,6 +3,7 @@
 ## F1: Questions
 ### Create
 * As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
+
 Acceptance Criteria:
 * There should be a nav link to a new questions page for logged-in users
   * There should not be a nav link for users that are not logged in
