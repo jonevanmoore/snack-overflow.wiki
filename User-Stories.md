@@ -2,7 +2,7 @@
 
 ## F1: Questions
 ### Create
-* As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
+As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
 
 Acceptance Criteria:
 * There should be a nav link to a new questions page for logged-in users
