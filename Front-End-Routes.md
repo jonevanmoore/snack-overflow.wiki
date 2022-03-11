@@ -10,7 +10,7 @@ Display new user form when not logged in
 * `POST /users` Submit form, redirect to /questions
 
 ## `/users/logout`	
-Redirect to /login
+Logout user and redirect to login form
 
 ## `/users/:id`
 Display user information and links to associated questions and answers
