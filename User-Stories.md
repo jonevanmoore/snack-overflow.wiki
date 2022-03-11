@@ -123,5 +123,20 @@ Acceptance Criteria
 
 ## B1: Polymorphic
 
+As a `user` I can `upvote / downvote questions AND comments`
+
+Acceptance Criteria
+* C: User can vote on questions and comments
+* R: User can see total of votes on questions and comments
+* U: User can change own votes
+* D: User can delete / remove own votes
 
 ## B2: Comments
+
+As a `user` I can `CRUD comments on answers and other comments`
+
+Acceptance Criteria
+* C: User can create comments in response to answers and other comments
+* R: User can see comments
+* U: 
+* D: 
