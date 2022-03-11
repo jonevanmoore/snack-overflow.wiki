@@ -2,17 +2,27 @@ This web app uses the following API routes to dynamically update the page to cre
 
 ## Upvotes / Downvotes
 
+STATE: NO UPVOTE OR DOWNVOTE. BOTH BUTTONS POST.
+
 A logged in user may upvote or downvote answers without causing a redirect or refresh 
 
 * `POST /votes`
 
 body: `{ type: (upvote | downvote), answer_id: id }`
 
+STATE: EITHER UPVOTE OR DOWNVOTE: ACTIVE VOTE: `DELETE`, INACTIVE VOTE: `PUT`
+
 A logged in user may cancel their upvote or downvote without causing a redirect or refresh
 
 * `DELETE /votes/:id`
 
 body: `{ type: (upvote | downvote) }`
+
+A logged in user may change their upvote or downvote without causing a redirect or refresh
+
+* `PUT /votes/:id`
+
+* body: `{  }`
 
 ## Editing Answers
 
