@@ -21,7 +21,7 @@
 * Links to associated questions, answers
 
 ## `/search`
-* Route: `POST /search`, redirects to `/search?*`
+* Route: `GET /search/?q=*`, redirects to `/search?q=*`
 
 ## `/questions`	
 * if logged in: home
