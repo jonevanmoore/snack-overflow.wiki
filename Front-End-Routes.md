@@ -16,9 +16,8 @@ Logout user and redirect to login form
 Display user information and links to associated questions and answers
 * `/users/:id/edit` Link to edit user form when on own user page
 
-## `/search`
-This is the Nav Bar search bar.
-* `GET /search/?q=*` Submit search query
+## `GET /search/?q=*`
+Submit search query and display list of results.
 
 # Pages
 
