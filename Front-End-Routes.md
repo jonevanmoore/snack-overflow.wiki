@@ -31,12 +31,13 @@
 * Questions page, display list of questions
 * Link to `questions/new`
 * Each question links to `/questions/:id`
+* Displays answer count
 
 ## `/questions/:id`
 * Display question
 * Display answers and associated votes
 * Link to edit question: `/questions/:id/edit`
-* Link to delete answers
+* Link to delete answers `DELETE /answers/:id`
 * Link to `/questions/:id/answers/new`
 * Displays answer count
 
