@@ -35,8 +35,9 @@
 ## `/questions/:id`
 * Display question
 * Display answers and associated votes
-* Vote controls
-* Link to edit answers: DYNAMIC ROUTE
+* Vote controls DYNAMIC ROUTE `POST/PUT/DELETE /votes/[:id]`
+* Link to edit question: `/questions/:id/edit`
+* Link to edit answers: DYNAMIC ROUTE `PUT /answers/:id`
 * Link to delete answers
 * Link to `/questions/:id/answers/new`
 * Displays answer count
@@ -50,4 +51,3 @@
 * when: logged in
 * Form for new question
   * `POST /questions`
-
