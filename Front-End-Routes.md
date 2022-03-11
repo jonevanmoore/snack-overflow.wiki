@@ -1,22 +1,28 @@
 Base level is navbar, home route when logged in is /questions
 
-`/users/login`		condition: not logged in
+## `/users/login`	
+* when: not logged in
 * Splash Page: login form, links to /signup and demo user?
 
-`/users/signup 	`	condition: not logged in
+## `/users/signup 	`
+* when: not logged in
 * Form to create account
 * Route: POST /users, redirects to /questions
 
-`/users/logout`		condition: logged in
+## `/users/logout`	
+* when: logged in
 
-`/users/:id`		condition: logged in
+## `/users/:id`
+* when: logged in
 * User page, display user information
 * Links to associated questions, answers
 
-`/search`
+## `/search`
 * Route: POST /search, redirects to /search?*
 
-`/questions`		if logged in: home, if not logged in: login
+## `/questions`	
+* if logged in: home
+* if not logged in: redirect to `/login`
 * Questions page, display list of questions
 * Link to `questions/new`
 * Each question links to `/questions/:id`
@@ -30,6 +36,7 @@ Base level is navbar, home route when logged in is /questions
     * POST to `/answers`, redirect to question
 * Display answer count
 
-`/questions/new`	condition: logged in
+## `/questions/new`
+* when: logged in
 * Form for new question
 
