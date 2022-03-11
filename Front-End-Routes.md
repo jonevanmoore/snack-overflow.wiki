@@ -35,24 +35,24 @@ Display list of questions
 
 ## `/questions/:id`
 Display question, answers, and associated votes
-* Link to edit question: `/questions/:id/edit`
-* Link to delete answers `DELETE /answers/:id`
-* Link to `/questions/:id/answers/new`
+* `/questions/:id/edit` Link to edit question
+* `DELETE /answers/:id` Link to delete answers 
+* `/questions/:id/answers/new` Link to new answer form
 
 ### Dynamic API Routes
-* Link to edit answers: DYNAMIC ROUTE `PUT /answers/:id`
-* Vote controls DYNAMIC ROUTE `POST/PUT/DELETE /votes/[:id]`
+* `PUT /answers/:id` Link to edit answers
+* `POST/PUT/DELETE /votes/[:id]` Add, remove, change vote
 
 ## `/questions/:id/edit`
 Display question edit form
-* Route `PUT /questions/:id`
+* `PUT /questions/:id` Submit form, redirect to question
 
 ## `/questions/:id/answers/new`
 Display new answer form
-  * `POST /answers`, redirect to question
+* `POST /answers` Submit form, redirect to question
 
 
 ## `/questions/new`
 * when: logged in
 Display new question form
-  * `POST /questions`
+* `POST /questions` Submit form, redirect to question
