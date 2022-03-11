@@ -42,6 +42,10 @@
 * Link to `/questions/:id/answers/new`
 * Displays answer count
 
+## `/questions/:id/edit`
+* Displays question edit form
+* Route `PUT /questions/:id`
+
 ## `/questions/:id/answers/new`
 * Display a form for a new answer
   * `POST /answers`, redirect to question
