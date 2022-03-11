@@ -2,7 +2,7 @@
 
 ## `/users/login`	
 * when: not logged in
-* Splash Page: login form, links to /signup and demo user?
+* Splash Page: login form, links to /signup and demo user
 
 ## `/users/signup 	`
 * when: not logged in
