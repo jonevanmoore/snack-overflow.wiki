@@ -1,5 +1,14 @@
 [Google Doc](https://docs.google.com/document/d/1OdRFl0oclT2y8VAvx8-kw86prNBOnuDgqQopauL91pY/edit?usp=sharing)
 
+## F0: Login
+
+As a `user` I can `sign up` so that `I can use the site`
+
+As a `user` I can `login` so that `I can use the site`
+
+As a `user` I can `logout` so that `protect my account`
+
+
 ## F1: Questions
 ### Create
 As a `user` I can `ask questions to the community` so that `I can gain knowledge on snacks`
