@@ -27,12 +27,9 @@ Display edit user form
 * `PUT /users` Submit form and redirect to user page
 
 ## `/questions`	
-* if logged in: home
-* if not logged in: redirect to `/login`
-Display list of questions
-* Link to `questions/new`
-* Each question links to `/questions/:id`
-* Displays answer count
+Display list of all questions and associated answer count if logged in. Otherwise, redirect to login.
+* `questions/new` Link to new question form
+* `/questions/:id` Link to question page on each question
 
 ## `/questions/:id`
 Display question, answers, and associated votes
