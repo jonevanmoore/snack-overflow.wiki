@@ -7,7 +7,7 @@
 ## `/users/signup 	`
 * when: not logged in
 * Form to create account
-* Route: POST /users, redirects to /questions
+  * Route: POST /users, redirects to /questions
 
 ## `/users/logout`	
 * when: logged in
