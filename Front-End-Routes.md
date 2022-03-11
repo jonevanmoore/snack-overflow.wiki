@@ -35,12 +35,14 @@
 ## `/questions/:id`
 * Display question
 * Display answers and associated votes
-* Vote controls DYNAMIC ROUTE `POST/PUT/DELETE /votes/[:id]`
 * Link to edit question: `/questions/:id/edit`
-* Link to edit answers: DYNAMIC ROUTE `PUT /answers/:id`
 * Link to delete answers
 * Link to `/questions/:id/answers/new`
 * Displays answer count
+
+### Dynamic API Routes
+* Link to edit answers: DYNAMIC ROUTE `PUT /answers/:id`
+* Vote controls DYNAMIC ROUTE `POST/PUT/DELETE /votes/[:id]`
 
 ## `/questions/:id/edit`
 * Displays question edit form
