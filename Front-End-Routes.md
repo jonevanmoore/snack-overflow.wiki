@@ -51,6 +51,5 @@ Display new answer form
 
 
 ## `/questions/new`
-* when: logged in
-Display new question form
+Display new question form when logged in. Otherwise, redirect to login form.
 * `POST /questions` Submit form, redirect to question
