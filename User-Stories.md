@@ -8,6 +8,8 @@ As a `user` I can `login` so that `I can use the site`
 
 As a `user` I can `logout` so that `protect my account`
 
+As a `user` I can `edit my account` so that `I can keep my profile up to date`
+
 
 ## F1: Questions
 ### Create
