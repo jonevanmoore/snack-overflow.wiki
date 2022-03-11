@@ -4,15 +4,11 @@ This web app uses the following API routes to dynamically update the page to cre
 
 A logged in user may upvote or downvote answers without causing a redirect or refresh 
 
-* `POST /answers/:id/upvotes`
-* `POST /answers/:id/downvotes`
 * `POST /votes` -> body: `{ type: (upvote | downvote), answer_id: id }`
 
 A logged in user may cancel their upvote or downvote without causing a redirect or refresh
 
-* `DELETE /upvotes/:id`
-* `DELETE /downvotes/:id`
-* `DELETE /votes`
+* `DELETE /votes`-> body: `{ type: (upvote | downvote), answer_id: id }`
 
 ## Editing Answers
 
