@@ -22,7 +22,7 @@ A logged in user may change their upvote or downvote without causing a redirect 
 
 * `PUT /votes/:id`
 
-* body: `{  }`
+* body: `{ type: (upvote | downvote) }`
 
 ## Editing Answers
 
