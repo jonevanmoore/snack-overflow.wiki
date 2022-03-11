@@ -16,8 +16,6 @@ A logged in user may cancel their upvote or downvote without causing a redirect 
 
 * `DELETE /votes/:id`
 
-body: `{ type: (upvote | downvote) }`
-
 A logged in user may change their upvote or downvote without causing a redirect or refresh
 
 * `PUT /votes/:id`
