@@ -17,6 +17,7 @@
 * User page, display user information
 * Link to `/users/:id/edit`
   * Edit User Form
+  * Route: `PUT /users`
 * Links to associated questions, answers
 
 ## `/search`
