@@ -138,5 +138,5 @@ As a `user` I can `CRUD comments on answers and other comments`
 Acceptance Criteria
 * C: User can create comments in response to answers and other comments
 * R: User can see comments
-* U: 
-* D: 
+* U: User can update their own comments
+* D: User can delete their own comments, and all associated comments
