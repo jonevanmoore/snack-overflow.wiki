@@ -23,21 +23,28 @@
 ## `/search`
 * Route: `GET /search/?q=*`, redirects to `/search?q=*`
 
+# Pages
+
 ## `/questions`	
 * if logged in: home
 * if not logged in: redirect to `/login`
 * Questions page, display list of questions
 * Link to `questions/new`
 * Each question links to `/questions/:id`
-  * Display question
-  * Display answers and associated votes
-  * Vote controls
-  * Link to edit answers: DYNAMIC ROUTE
-  * Link to delete answers
-  * Link to `/questions/:id/answers/new`
-    * Display a form for a new answer
-    * `POST /answers`, redirect to question
-* Display answer count
+
+## `/questions/:id`
+* Display question
+* Display answers and associated votes
+* Vote controls
+* Link to edit answers: DYNAMIC ROUTE
+* Link to delete answers
+* Link to `/questions/:id/answers/new`
+* Displays answer count
+
+## `/questions/:id/answers/new`
+* Display a form for a new answer
+  * `POST /answers`, redirect to question
+
 
 ## `/questions/new`
 * when: logged in
