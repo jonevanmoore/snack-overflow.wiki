@@ -10,9 +10,9 @@ body: `{ type: (upvote | downvote), answer_id: id }`
 
 A logged in user may cancel their upvote or downvote without causing a redirect or refresh
 
-* `DELETE /votes`
+* `DELETE /votes/:id`
 
-body: `{ type: (upvote | downvote), answer_id: id }`
+body: `{ type: (upvote | downvote) }`
 
 ## Editing Answers
 
