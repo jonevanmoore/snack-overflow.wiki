@@ -1,4 +1,4 @@
-Base level is navbar, home route when logged in is /questions
+# NavBar Links:
 
 ## `/users/login`	
 * when: not logged in
