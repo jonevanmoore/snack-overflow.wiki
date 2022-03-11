@@ -1,3 +1,6 @@
+[Google Doc](https://docs.google.com/document/d/1OdRFl0oclT2y8VAvx8-kw86prNBOnuDgqQopauL91pY/edit?usp=sharing)
+
+
 This web app uses the following API routes to dynamically update the page to create a single-page-app-like feel for the user for specific features.
 
 ## Upvotes / Downvotes
