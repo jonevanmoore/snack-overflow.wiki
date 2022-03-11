@@ -39,7 +39,6 @@
 * Link to edit question: `/questions/:id/edit`
 * Link to delete answers `DELETE /answers/:id`
 * Link to `/questions/:id/answers/new`
-* Displays answer count
 
 ### Dynamic API Routes
 * Link to edit answers: DYNAMIC ROUTE `PUT /answers/:id`
