@@ -7,7 +7,7 @@
 ## `/users/signup 	`
 * when: not logged in
 * Form to create account
-  * Route: POST /users, redirects to /questions
+  * Route: `POST /users`, redirects to /questions
 
 ## `/users/logout`	
 * when: logged in
@@ -21,7 +21,7 @@
 * Links to associated questions, answers
 
 ## `/search`
-* Route: POST /search, redirects to /search?*
+* Route: `POST /search`, redirects to `/search?*`
 
 ## `/questions`	
 * if logged in: home
@@ -36,10 +36,11 @@
   * Link to delete answers
   * Link to `/questions/:id/answers/new`
     * Display a form for a new answer
-    * POST to `/answers`, redirect to question
+    * `POST /answers`, redirect to question
 * Display answer count
 
 ## `/questions/new`
 * when: logged in
 * Form for new question
+  * `POST /questions`
 
