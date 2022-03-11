@@ -8,11 +8,14 @@ Base level is navbar, home route when logged in is /questions
 * Route: POST /users, redirects to /questions
 
 `/users/logout`		condition: logged in
+
 `/users/:id`		condition: logged in
 * User page, display user information
 * Links to associated questions, answers
+
 `/search`
 * Route: POST /search, redirects to /search?*
+
 `/questions`		if logged in: home, if not logged in: login
 * Questions page, display list of questions
 * Link to `questions/new`
@@ -26,6 +29,7 @@ Base level is navbar, home route when logged in is /questions
     * Display a form for a new answer
     * POST to `/answers`, redirect to question
 * Display answer count
+
 `/questions/new`	condition: logged in
 * Form for new question
 
