@@ -1,29 +1,30 @@
 # NavBar Links:
 
 ## `/users/login`	
-* when: not logged in
-* Splash Page: login form, links to /signup and demo user
+Display login splash page when not logged in
+* `/signup` Link to new user form
+* Link to demo user
 
-## `/users/signup 	`
-* when: not logged in
-* Form to create account
-  * Route: `POST /users`, redirects to /questions
+## `/users/signup`
+Display new user form when not logged in
+* `POST /users` Submit form, redirect to /questions
 
 ## `/users/logout`	
-* when: logged in
+Redirect to /login
 
 ## `/users/:id`
-* when: logged in
-* User page, display user information
-* Link to `/users/:id/edit`
-  * Edit User Form
-  * Route: `PUT /users`
-* Links to associated questions, answers
+Display user information and links to associated questions and answers
+* `/users/:id/edit` Link to edit user form when on own user page
 
 ## `/search`
-* Route: `GET /search/?q=*`, redirects to `/search?q=*`
+This is the Nav Bar search bar.
+* `GET /search/?q=*` Submit search query
 
 # Pages
+
+## `/users/:id/edit`
+Display edit user form
+* `PUT /users` Submit form and redirect to user page
 
 ## `/questions`	
 * if logged in: home
