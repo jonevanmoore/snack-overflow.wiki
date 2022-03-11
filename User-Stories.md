@@ -103,7 +103,7 @@ Acceptance Criteria
 * One arrow is for upvoting, the other for downvoting.
 
 ### Read
-As a `user`, I can `see how people voted on answers` so I `know which ones are more credible.`
+As `anybody`, I can `see how people voted on answers` so I `know which ones are more credible.`
 
 Acceptance Criteria
 * Every answer displays the amount of votes it has
