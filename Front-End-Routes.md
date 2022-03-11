@@ -38,7 +38,7 @@ Display question, answers, and associated votes
 * `/questions/:id/answers/new` Link to new answer form
 
 ### Dynamic API Routes
-* `PUT /answers/:id` Link to edit answers
+* `PUT /answers/:id` Edit answers
 * `POST/PUT/DELETE /votes/[:id]` Add, remove, change vote
 
 ## `/questions/:id/edit`
