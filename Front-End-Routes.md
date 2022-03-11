@@ -15,6 +15,8 @@
 ## `/users/:id`
 * when: logged in
 * User page, display user information
+* Link to `/users/:id/edit`
+  * Edit User Form
 * Links to associated questions, answers
 
 ## `/search`
