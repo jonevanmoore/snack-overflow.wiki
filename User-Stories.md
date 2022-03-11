@@ -1,6 +1,6 @@
 [Google Doc](https://docs.google.com/document/d/1OdRFl0oclT2y8VAvx8-kw86prNBOnuDgqQopauL91pY/edit?usp=sharing)
 
-## F0: Login
+## F0: User Actions
 
 As a `user` I can `sign up` so that `I can use the site`
 
