@@ -25,7 +25,7 @@
 ## 6. Upvote / Downvote Answers
 * Logged in users can upvote, downvote, or cancel their existing votes on answers
 * Users can see the voting score of displayed answers
-## 7. Polymorphic voting
-* Votes can be applied to questions and answers
+## 7. Light / Dark Mode
+* Applies theme and saves user preference
 ## 8. Comments
 * Comments can be made in response to questions?, answers, and other comments?
