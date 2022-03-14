@@ -133,15 +133,12 @@ Acceptance Criteria
 * There’s a button that deletes your vote
 
 
-## B1: Light / Dark Mode: TO BE UPDATED
+## B1: Light / Dark Mode
 
-As a `user` I can `...`
+As a `user` I can `toggle between light and dark mode`
 
 Acceptance Criteria
-* C: 
-* R: 
-* U: 
-* D: 
+* There is a toggle and the preference is saved
 
 ## B2: Comments
 
