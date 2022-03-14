@@ -133,15 +133,15 @@ Acceptance Criteria
 * There’s a button that deletes your vote
 
 
-## B1: Polymorphic
+## B1: Light / Dark Mode: TO BE UPDATED
 
-As a `user` I can `upvote / downvote questions AND comments`
+As a `user` I can `...`
 
 Acceptance Criteria
-* C: User can vote on questions and comments
-* R: User can see total of votes on questions and comments
-* U: User can change own votes
-* D: User can delete / remove own votes
+* C: 
+* R: 
+* U: 
+* D: 
 
 ## B2: Comments
 
