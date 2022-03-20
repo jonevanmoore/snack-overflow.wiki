@@ -11,19 +11,18 @@ A logged in user may upvote or downvote answers without causing a redirect or re
 
 * `POST /votes`
 
-body: `{ type: (upvote | downvote), answer_id: id }`
+body: `{ value: (-1 | 0 | 1), answer_id: id }`
 
 STATE: EITHER UPVOTE OR DOWNVOTE: ACTIVE VOTE: `DELETE`, INACTIVE VOTE: `PUT`
 
 A logged in user may cancel their upvote or downvote without causing a redirect or refresh
 
-* `DELETE /votes/:id`
+* `POST /votes/:id`
+* This route doesn't actually delete the vote, but sets its value to 0.
 
 A logged in user may change their upvote or downvote without causing a redirect or refresh
 
-* `PUT /votes/:id`
-
-* body: `{ type: (upvote | downvote) }`
+* `POST /votes/:id`
 
 ## Editing Answers
 
